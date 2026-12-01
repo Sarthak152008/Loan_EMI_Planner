@@ -1,11 +1,9 @@
-
 #include <iostream>
 #include <string>
 #include <cmath>
 #include <iomanip>
 #include <stdexcept>
 #include <limits>
-
 using namespace std;
 
 // ==========================================
@@ -20,7 +18,6 @@ struct Applicant {
     double existingObligations;
 
 };
-
 
 // ==========================================
 // 2. EMI CALCULATOR CLASS
