@@ -539,51 +539,6 @@ If an invalid value is entered, the application throws an exception and displays
 
 Actual loan terms and eligibility depend on the bank or financial institution.
 
----
-
-# 16. Viva Questions and Answers
-
-**Q1. What is EMI?**
-
-EMI stands for Equated Monthly Installment. It is the fixed monthly payment made by a borrower to repay a loan.
-
-**Q2. What is the reducing-balance method?**
-
-Interest is calculated on the outstanding principal amount. As the principal decreases, the interest portion generally decreases.
-
-**Q3. Why is the pow() function used?**
-
-The EMI formula contains an exponential term, so pow() from the cmath library is used.
-
-**Q4. What is function overloading?**
-
-Function overloading allows multiple functions to have the same name but different parameter lists.
-
-**Q5. Why are constant members used?**
-
-Constant members protect fixed values such as interest rates and the maximum EMI ratio from modification.
-
-**Q6. What is a moratorium?**
-
-A moratorium is a temporary pause in regular loan repayment. Interest may continue to accumulate during this period.
-
-**Q7. What is amortization?**
-
-Amortization is the process of repaying a loan gradually through periodic payments.
-
-**Q8. Why is exception handling used?**
-
-It helps detect invalid inputs and display meaningful error messages.
-
-**Q9. What is the difference between principal and interest?**
-
-Principal is the borrowed amount, while interest is the cost charged for borrowing that amount.
-
-**Q10. Which C++ library is used for mathematical calculations?**
-
-The `<cmath>` library is used for mathematical functions such as pow().
-
----
 
 # 17. Future Enhancements
 
