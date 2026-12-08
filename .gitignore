@@ -1,0 +1,32 @@
+
+# Compiled executable files
+*.exe
+*.out
+*.o
+*.obj
+
+# Debug files
+*.pdb
+*.ilk
+*.dll
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Build folders
+build/
+bin/
+Debug/
+Release/
+
+# Temporary files
+*.tmp
+*.log
+*.bak
+
+# OS generated files
+Thumbs.db
+.DS_Store
